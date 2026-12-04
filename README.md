@@ -19,7 +19,7 @@
 * **Horacio:** Pedidos puntuales.
 * **Cuatro:** Pedidos sobre emisiones.
 * **EPEC (Victoria / Juan Cruz):** Reinicios de Planet Press (ya contemplado arriba) y atención de integración **Thuban** en Planet.
-* **Edith:** Consultas sobre envíos BIF (puede solicitar envíos antiguos o similares).
+* **Mailexpress:** Consultas sobre envíos BIF (puede solicitar envíos antiguos o similares).
 
 ---
 
