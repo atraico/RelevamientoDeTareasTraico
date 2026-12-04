@@ -5,7 +5,7 @@
 | Incidencia / Tarea | Referencia / Contacto / Canal | Notas |
 | :--- | :--- | :--- |
 | **Reinicios Planet Press en EPEC** | `Zendesk #7101` | - |
-| **Cambios en formulario papel/digital ECOGAS** | Email - `Requerimiento #62253` | **IMPORTANTE** |
+| **Cambios en formulario papel/digital ECOGAS** | Email - `Requerimiento #62253` | - |
 | **Pedidos de AVD históricos** | `Zendesk #6629` | Relevado por Sergio Vergarruti |
 | **Pedidos de informes BIF diarios** | Propio | - |
 | **Problemas de generación papel** | Tini | - |
