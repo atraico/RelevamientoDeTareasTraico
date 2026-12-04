@@ -12,6 +12,7 @@
 | **Problemas de emisión papel** | Tini | Relacionado a la generación papel, pero no son conceptos iguales |
 | **Problemas envío automático Airflow** | Tini / Marian / Telegram | Scope propio: desde Airflow al servidor de envío |
 | **Corte de luz (inicio y control de procesos)** | Telegram | Verificación del correcto inicio de procesos |
+| **Wordpress** | Cambios y mostrar Lightsaik | -- |
 
 ### 👥 Atención a pedidos y consultas puntuales
 * **Jorge Cuatro:** Envío mensual de información de certificación papel Cuyo.
