@@ -107,3 +107,4 @@
   * [ ] Servidor 76 (`DXWS201976`)
   * [ ] Grafana
 * [ ] **Cambiar bot de Telegram:** Actualmente está asociado a mi nombre y número de teléfono.
+* [ ] * [ ] AGREGAR GENTE A LA VPN+TRANSFE.
