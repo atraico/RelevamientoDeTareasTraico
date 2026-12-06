@@ -1,5 +1,5 @@
 # 📋 Relevamiento de Incidencias, Tareas e Infraestructura
-
+## Videso: https://drive.google.com/drive/folders/1qOOkaiXRFnYW-UbZGHk0L9tEJyw3udGi
 ## 🚨 Incidencias Nivel 0
 
 | Incidencia / Tarea | Referencia / Contacto / Canal | Notas |
