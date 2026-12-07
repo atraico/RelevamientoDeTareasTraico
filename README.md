@@ -102,10 +102,10 @@
 
 ## 🧹 Pendientes de Desvinculación (Cosas a sacarme)
 
-* [ ] **Normalizar acceso a VPN en ECOGAS y EPEC:** Actualmente ambos accesos están anclados a mi número de teléfono.
+* [ ] **Normalizar acceso a VPN en ECOGAS y EPEC:** Actualmente ambos accesos están anclados a mi número de teléfono. --> 
 * [ ] **Normalizar envíos de reportes con mi email:**
   * [ ] Airflow
   * [ ] Servidor 76 (`DXWS201976`)
   * [ ] Grafana
-* [ ] **Cambiar bot de Telegram:** Actualmente está asociado a mi nombre y número de teléfono.
+* [ ] **Cambiar bot de Telegram:** Actualmente está asociado a mi nombre y número de teléfono. -->nehuen
 * [ ]  **AGREGAR GENTE A LA VPN+TRANSFE.**
