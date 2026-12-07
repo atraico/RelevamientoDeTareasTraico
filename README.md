@@ -7,7 +7,7 @@
 | **Reinicios Planet Press en EPEC** | `Zendesk #7101` | - |
 | **Cambios en formulario papel/digital ECOGAS** | Email - `Requerimiento #62253` | - |
 | **Pedidos de AVD históricos** | `Zendesk #6629` | Relevado por Sergio Vergarruti |
-| **Pedidos de informes BIF diarios** | Propio | - |
+| **Pedidos de informes BIF diarios** | EMA/MailExpress | - |
 | **Problemas de generación papel** | Tini | - |
 | **Problemas de emisión papel** | Tini | Relacionado a la generación papel, pero no son conceptos iguales |
 | **Problemas envío automático Airflow** | Tini / Marian / Telegram | Scope propio: desde Airflow al servidor de envío |
